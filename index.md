@@ -22,3 +22,6 @@ Right now, I am still going through a lot changes in terms of what career direct
 
 # Contact Information:
 (placeholder)
+
+Current Resume:
+<embed src="/ds-portfolio/DSCI101-Resume-Draft-2.pdf" type="application/pdf" width="100%" height="800px" />
