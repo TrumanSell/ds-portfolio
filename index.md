@@ -21,7 +21,7 @@ Further down the road (~1 year), I hope to join a company in an internship posit
 Right now, I am still going through a lot changes in terms of what career direction I want to move in, so I won't settle on any concrete long term goals now. However, I will move forward with skills I've gained in career searching, professional readiness, and newfound perspectives of paths in data science.
 
 # Contact Information:
-(placeholder)
+(Coming soon)
 
 Current Resume:
 <embed src="/ds-portfolio/DSCI101-Resume-Draft-2.pdf" type="application/pdf" width="100%" height="800px" />
